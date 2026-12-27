@@ -1,16 +1,26 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ru">
 <head>
-    <link rel="manifest" href="manifest.json">
-    <link rel="apple-touch-icon" href="icon-192.png">
-    <link rel="stylesheet" href="styles.css">
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Дисципина</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Саморазвитие</title>
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+  <div class="rotate-warning">Поверните телефон вертикально</div>
 
+  <nav id="Panel">
+    <span class="lens" aria-hidden="true"></span>
+    <button class="tab" aria-label="Главная">
+      <svg viewBox="0 0 24 24"><path d="M3 11l9-8 9 8M5 9.5V21h5v-6h4v6h5V9.5"/></svg>
+    </button>
+    <button class="tab" aria-label="Часы">
+      <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg>
+    </button>
+    <button class="tab" aria-label="Раздел 3"></button>
+    <button class="tab" aria-label="Раздел 4"></button>
+  </nav>
 
-    <script src="script.js"></script>
+  <script src="script.js"></script>
 </body>
 </html>
